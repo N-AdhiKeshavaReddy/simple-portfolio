@@ -1,0 +1,26 @@
+h1 {
+  color: rgb(247, 50, 50);
+  background-color: rgb(171, 177, 159);
+  text-align: center;
+}
+h2 {
+  color: rgb(6, 49, 130);
+  background-color: rgb(19, 144, 123);
+  text-align: center;
+  width: 30%;
+  margin: 0px auto;
+  padding:
+    10px,
+    10px 50px 50px;
+  border-radius: 10px;
+  border: 5px solid purple;
+  border-left: blueviolet;
+  border-right: blueviolet;
+  box-shadow: 10px 10px 70px rgb(205, 50, 200);
+}
+
+a {
+  color: black;
+  font-family: sans-serif;
+  text-decoration: none;
+}
